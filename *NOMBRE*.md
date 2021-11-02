@@ -4,7 +4,7 @@ Bienvenidos al repositorio del proyecto de la asignatura de mecatrónica, perten
 
 Los encargados de realizar el proyecto somos:
 
-          > `David Tapiador de vera ---> [https://github.com/tapi1300/](https://github.com/tapi1300/)`
-          > `Daniel Granizo Sánchez ---> [https://github.com/granizo331](https://github.com/granizo331)`
-          > `Achraf Errahmani ---> [https://github.com/achrafnvl](https://github.com/achrafnvl)`
+          > `David Tapiador de vera ---> https://github.com/tapi1300/`
+          > `Daniel Granizo Sánchez ---> https://github.com/granizo331`
+          > `Achraf Errahmani ---> https://github.com/achrafnvl`
 
