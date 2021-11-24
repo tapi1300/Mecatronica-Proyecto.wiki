@@ -23,6 +23,7 @@ La intención principal de este proyecto es al de crear un robot móvil educativ
 * Cables
 * Tornillos
 * Resistencias
+* Cinta americana
 
 
 
