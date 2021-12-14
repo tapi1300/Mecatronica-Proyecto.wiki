@@ -19,7 +19,8 @@ La intención principal de este proyecto es al de crear un robot móvil educativ
 * 1 rueda móvil 
 * Madera para la base
 * Placa elegoo UNO R3 
-* 2 sensores infrarojos
+* 2 sensores infrarojos zum bloqs bq
+* 1 sensor ultrasonido HC-SR04
 * Cables
 * Tornillos
 * Resistencias
