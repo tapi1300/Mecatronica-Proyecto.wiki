@@ -91,7 +91,7 @@ Por último lo que queda por incluir al robot (a parte de la batería que será 
 
 Para poder trabajar con la placa y los sensores necesitamos añadir los cables:
 
-![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/montaje_cables.jpeg)
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/montaje_cableado.png)
 
 Como vemos en la imagen existe un lío de cables importante por lo que decidimos juntar los cable usando bridas:
 
