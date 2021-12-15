@@ -87,7 +87,7 @@ Para la colocación de esta base hemos tenido que tener en cuenta su posición y
 Por último lo que queda por incluir al robot (a parte de la batería que será añadida después) es la protoboard. Para incluirla hemos optado por usar cinta de doble cara de nuevo para sujetarlo a la marca que antes habíamos realizado:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/final_2.jpeg)
 
-#Lío de cables 
+# Lío de cables 
 
 Para poder trabajar con la placa y los sensores necesitamos añadir los cables:
 
