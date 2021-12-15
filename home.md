@@ -29,6 +29,7 @@ de esquivar obstáculos
 * Escuadras de chapa
 * Remache de aluminio de 6 mm
 * Juntas tóricas
+* Protoboard
 
 # Apartados
 
