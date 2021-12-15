@@ -19,4 +19,12 @@ Es importante destacar que estos bocetos nos sirvieron para hacernos una idea in
 
 # Primeros pasos en Freecad
 
-Una vez decidida la idea había que ponerse manos a la obra. Para ello decidimos usar [Freecad](https://www.freecadweb.org/) a la hora de realizar los modelos 3D de nuestro robot. El mayor problema que se presentaba era que nunca habíamos trabajado con ello. Realizamos algunos diseños de prueba para empezar a familiarizarnos con el entorno y en poco tiempo nos acostumbramos ya que ya habíamos trabajado con otros softwares de diseño como [Blender](https://www.blender.org/). 
+Una vez decidida la idea había que ponerse manos a la obra. Para ello decidimos usar [Freecad](https://www.freecadweb.org/) a la hora de realizar los modelos 3D de nuestro robot. El mayor problema que se presentaba era que nunca habíamos trabajado con ello. Realizamos algunos diseños de prueba para empezar a familiarizarnos con el entorno y en poco tiempo nos acostumbramos ya que ya habíamos trabajado con otros softwares de diseño como [Blender](https://www.blender.org/). Incluyo también algunos vídeos que nos sirvieron de gran ayuda a la hora de aprender a trabajar con el programa:
+* [Tomar medidas](https://www.youtube.com/watch?v=mkTZ-6UI2ts&ab_channel=JuanGonzalezGomez)
+* [Visualizacion](https://www.youtube.com/watch?v=mkTZ-6UI2ts&ab_channel=JuanGonzalezGomez)
+* [Sketcher](https://www.youtube.com/watch?v=gbNg3mzm84s&ab_channel=JokoEngineeringhelp)
+* [Redondeos](https://www.youtube.com/watch?v=jdCREzRmiro&ab_channel=JuanGonzalezGomez)
+* [Varios objetos](https://www.youtube.com/watch?v=mEm7R_ND8aA&ab_channel=ChepeCarlos)
+* [Exportando diseños](https://www.youtube.com/watch?v=9dGCXeflmOc&ab_channel=JuanFernandodelaRosaReyes)
+* [Proyecciones](https://www.youtube.com/watch?v=26l9s31Cn0w&ab_channel=MufasuCAD)
+
