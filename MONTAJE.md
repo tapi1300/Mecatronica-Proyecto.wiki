@@ -59,3 +59,6 @@ El siguiente paso era colocar la placa que utilizaríamos para nuestro proyecto.
 En esta foto podemos apreciar la pieza que usamos:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/belcro.jpeg)
 
+En la siguiente figura apreciamos como quedó la placa sobre el robot:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/arriba.jpeg)
+
