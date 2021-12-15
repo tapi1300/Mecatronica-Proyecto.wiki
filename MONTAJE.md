@@ -53,3 +53,6 @@ El siguiente paso era colocar la base del sensor ultrasonidos en la que iría en
 En la siguiente foto podemos ver el resultado de incluir la base donde irá acoplado el sensor ultrasonidos al robot:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/vista_base_ultrasonidos.jpeg)
 
+# Placa Elegoo UNO R3
+
+El siguiente paso era colocar la placa que utilizaríamos para nuestro proyecto. En este caso habíamos elegido Elegoo UNO R3 que iría colocado en la parte de arriba del robot. Esta placa con agujeros por los que se pueden pasar los tornillos así qué en un principio pensamos en anclar la placa con cuatro tornillos a la madera. Más tarde pensamos que tal vez si los tornillos estaban demasiado apretados podrían hacer que los pines por debajo de la placa sufriesen algún daño. Como solución a esto encontramos una pieza redonda que tenía velcro en su superficie y decidimos anclar la 
