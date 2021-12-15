@@ -29,7 +29,7 @@ de esquivar obstáculos
 * Escuadras de chapa
 * Remache de aluminio de 6 mm
 
-# APARTADOS
+# Apartados
 
 Hemos dividido el proyecto en 4 partes:
 1. Antes del diseño
