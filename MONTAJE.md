@@ -18,3 +18,7 @@ Como ya comentamos anteriormente las ruedas irían ancladas con dos tornillos a 
 En la siguiente imagen apreciamos las ruedas ya unidas a la corona:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/rueas_corona.jpeg)
 
+En este momento surgió uno de los problemas del montaje: a la hora de unir la corona al servo los tornillos sobresalían tanto por la parte de atrás de la rueda que era imposible que el servo girase 180º para recorrer una vuelta completa. Ante este problema decidí cortar los tornillos con un alicate para que quedaran lo más a ras posible de la parte de atrás de la rueda:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/ruedas_cortados_tornillos.jpeg)
+Después de cortar los 4 tornillos finalmente completamos el montaje de las ruedas:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/ruedas_unidas_servo.jpeg)
