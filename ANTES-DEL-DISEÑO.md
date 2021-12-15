@@ -28,3 +28,6 @@ Una vez decidida la idea había que ponerse manos a la obra. Para ello decidimos
 * [Exportando diseños](https://www.youtube.com/watch?v=9dGCXeflmOc&ab_channel=JuanFernandodelaRosaReyes)
 * [Proyecciones](https://www.youtube.com/watch?v=26l9s31Cn0w&ab_channel=MufasuCAD)
 
+# ¿Qué materiales usamos?
+
+Otro de los problemas que teníamos eran las dudas a la hora de decidir que materiales usar para la construcción de nuestro robot. Para la base en un principio pensamos en usar contrachapado aunque finalmente decidimos utilizar madera. Esto nos llevaba a cambios a la hora del uso de distintos tornillos y tuercas. Por otro lado también decidimos imprimir las ruedas utilizando la impresora 3D ya que queríamos aprender a usarla aunque sólo fuera para eso.
