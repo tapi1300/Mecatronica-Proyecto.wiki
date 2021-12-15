@@ -31,9 +31,16 @@ Una vez teníamos las ruedas montadas decidimos añadir los sensores infrarrojos
 
 Para ello debíamos hacer unos taladros en la madera para poder meter los tornillos. En este caso decidimos usar una broca de 2,75 mm:
 
-FOTO BROCA
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/broca.jpeg)
 Decidimos también que los sensores estuvieran un poco más dentro de la placa y no tan afuera para que no sobresalieran al tener una forma hexagonal
 Podemos ver en la siguiente foto los taladros realizados para uno de los sensores:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/agujero_infra.jpeg)
+
+Una vez realizado los agujeros debemos coger dos tornillos de 4 mm rosca-madera y dos tuercas del mismo tamaño para cada uno de los sensores. En esta foto podemos ver el montaje de uno de ellos:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/un_infra.jpeg)
+Quedaría colocar el otro para que quedase simétrico:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/infra_puestos.jpeg)
+
+
 
 
