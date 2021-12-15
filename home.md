@@ -10,7 +10,8 @@ Los encargados de realizar el proyecto somos:
 
 # INTRODUCCION 
 
-La intención principal de este proyecto es al de crear un robot móvil educativo que suponga un pequeño reto a la hora de su diseño e implementación. Buscamos integrar en él diversas características y sensores que nos permitan explorar más posibilidades de los robots móviles. El funcionamiento básico del robot será el de moverse dentro de un determinado espacio evitando salirse de el.
+La intención principal de este proyecto es al de crear un robot móvil educativo que suponga un pequeño reto a la hora de su diseño e implementación. Buscamos integrar en él diversas características y sensores que nos permitan explorar más posibilidades de los robots móviles. El funcionamiento básico del robot será el de moverse dentro de un determinado espacio evitando salirse de el a la vez que es capaz 
+de esquivar obstáculos
 
 # INGREDIENTES 
 
@@ -19,12 +20,14 @@ La intención principal de este proyecto es al de crear un robot móvil educativ
 * 1 rueda móvil 
 * Madera para la base
 * Placa elegoo UNO R3 
-* 2 sensores infrarojos zum bloqs bq
+* 2 sensores infrarojos ZumBloq
 * 1 sensor ultrasonido HC-SR04
 * Cables
-* Tornillos
-* Resistencias
-* Cinta americana
+* Tornillos rosca-madera 4 mm
+* Tuercas 4 mm
+* Cinta de doble cara
+* Escuadras de chapa
+* Remache de aluminio de 6 mm
 
 
 
