@@ -82,3 +82,7 @@ En las siguientes imágenes vemos varias vistas del resultado de la base para la
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/base_rueda_loca.jpeg)
 Para la colocación de esta base hemos tenido que tener en cuenta su posición y para ello la hemos atornillado a 7 cm de los lados del robot 
 
+# Protoboard
+
+Por último lo que queda por incluir al robot (a parte de la batería que será añadida después) es la protoboard. Para incluirla hemos optado por usar cinta de doble cara de nuevo para sujetarlo a la marca que antes habíamos realizado:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/final_2.jpeg)
