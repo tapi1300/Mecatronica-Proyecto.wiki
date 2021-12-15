@@ -62,3 +62,6 @@ En esta foto podemos apreciar la pieza que usamos:
 En la siguiente figura apreciamos como quedó la placa sobre el robot:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/arriba.jpeg)
 
+# Incluyendo las ruedas
+
+El siguiente paso que seguimos fué el de añadir las ruedas al robot. En un principio pensamos en realizar un soporte para ellas pero ante la falta de madera optamos por pegarlas con cinta de doble cara al robot:
