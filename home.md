@@ -28,6 +28,7 @@ de esquivar obstáculos
 * Cinta de doble cara
 * Escuadras de chapa
 * Remache de aluminio de 6 mm
+* Juntas tóricas
 
 # Apartados
 
