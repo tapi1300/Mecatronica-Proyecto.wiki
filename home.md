@@ -13,7 +13,7 @@ Los encargados de realizar el proyecto somos:
 La intención principal de este proyecto es al de crear un robot móvil educativo que suponga un pequeño reto a la hora de su diseño e implementación. Buscamos integrar en él diversas características y sensores que nos permitan explorar más posibilidades de los robots móviles. El funcionamiento básico del robot será el de moverse dentro de un determinado espacio evitando salirse de el a la vez que es capaz 
 de esquivar obstáculos
 
-# Ingradientas
+# Ingredientes
 
 * 2 motores
 * 2 ruedas fijas 
