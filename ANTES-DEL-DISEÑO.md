@@ -15,4 +15,8 @@ al contar con dos brazos.
 Después de esto realizamos otro boceto a mano alzada de un robot móvil que podría aproximarse más a nuestras posibilidades. Decidimos que iba a contar con un sensor ultrasonidos, una rueda loca para poder asegurarnos todas las posibilidades de movimiento y estabilidad y dos sensores infrarrojos.
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/Dise%C3%B1os/Boceto_final.jpeg)
 
-Es importante destacar que estos bocetos nos sirvieron para hacernos una idea inicial sobre lo que luego terminaríamos construyendo
+Es importante destacar que estos bocetos nos sirvieron para hacernos una idea inicial sobre lo que luego terminaríamos construyendo.
+
+# Primeros pasos en Freecad
+
+Una vez decidida la idea había que ponerse manos a la obra. Para ello decidimos usar [Freecad](https://www.freecadweb.org/) a la hora de realizar los modelos 3D de nuestro robot. El mayor problema que se presentaba era que nunca habíamos trabajado con ello. 
