@@ -70,3 +70,9 @@ El siguiente paso que seguimos fué el de añadir las ruedas al robot. En un pri
 
 Después de ello añadimos la junta tórica a las ruedas para que esta pueda deslizarse correctamente y mejorar la adherencia:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/rueda_torica.jpeg)
+
+# El problema de la estabilidad 
+
+Una vez puestas las ruedas en el robot quedaba lidiar con el problema de la estabilidad. Nos faltaba por incluir la rueda loca en el robot y no habíamos tenido en cuenta que las ruedas eran demasiado grandes y el robot no iba a poder estar a la misma altura ya que la rueda loca era muy pequeña. En un principio pensamos incluir un taco de madera para que la rueda loca estuviera más loca pero nos resultaba muy rudimentario. Finalmente decidimos construir una estructura (base) con escuadras unidas por un remache sobre la que se sostendría la rueda loca y nos permitía aumentar la altura para que se adaptase a la de las ruedas traseras. Para ello usamos dos escuadras y un remache de 6 mm. En la siguiente foto vemos una de las escuadras que utilizamos:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/escuadra.jpeg)
