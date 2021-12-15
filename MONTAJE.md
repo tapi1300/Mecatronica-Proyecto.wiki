@@ -9,3 +9,12 @@ Lo siguiente que decidimos hacer fué marcar en la placa los lugares donde aprox
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/plantilla_abajo_inicial.jpeg)
 Muestro también la parte arriba del robot marcada:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/plantilla_agujeros_elementos.jpeg)
+
+# Montaje de las ruedas
+
+El siguiente paso que decidí hacer es realizar el montaje de la rueda primero a la corona del servo y después al propio servomotor.
+Como ya comentamos anteriormente las ruedas irían ancladas con dos tornillos a la corona del servo que cuenta con 4 brazos.
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/ruedas.jpeg)
+En la siguiente imagen apreciamos las ruedas ya unidas a la corona:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/rueas_corona.jpeg)
+
