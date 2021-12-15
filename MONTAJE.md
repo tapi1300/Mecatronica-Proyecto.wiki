@@ -44,7 +44,12 @@ Quedaría colocar el otro para que quedase simétrico:
 Como se puede apreciar en las fotos, otro de los problemas durante el montaje fué que nos equivocamos a la hora de poner los sensores infrarrojos ya que los colocamos al revés (potenciómetro mirando al suelo). Debido a ello tuvimos que retirarlos y darles la vuelta. Ahora apareció otro problema ya que con una tuerca no nos bastaba para poner el sensor ya que el potenciómetro chocaba con la parte de abajo del coche por lo que decidimos incluir una segunda tuerca:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/sensor_infra_cambiado.jpeg)
 
+# Base para el sensor ultrasonidos
 
+El siguiente paso era colocar la base del sensor ultrasonidos en la que iría encajado el sensor en la parte frontal del coche, en el medio de esta. Los agujeros para los tornillos los realizamos a la par que los de los infrarrojos ya que nos suponía más facilidad a la hora de taladrar. Además lo atornillamos antes de incluir las ruedas debido a que con ellas hubiera sido más complicado atornillar. En este caso utilizamos una base para el ultrasonidos ya fabricada que compramos en una tienda de componentes eléctronicos:
 
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/base_sensor_ultra.jpeg)
 
+En la siguiente foto podemos ver el resultado de incluir la base donde irá acoplado el sensor ultrasonidos al robot:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/vista_base_ultrasonidos.jpeg)
 
