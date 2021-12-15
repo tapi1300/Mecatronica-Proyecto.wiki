@@ -67,3 +67,6 @@ En la siguiente figura apreciamos como quedó la placa sobre el robot:
 El siguiente paso que seguimos fué el de añadir las ruedas al robot. En un principio pensamos en realizar un soporte para ellas pero ante la falta de madera optamos por pegarlas con cinta de doble cara al robot:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/abajo_sin_loca.jpeg)
+
+Después de ello añadimos la junta tórica a las ruedas para que esta pueda deslizarse correctamente y mejorar la adherencia:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/rueda_torica.jpeg)
