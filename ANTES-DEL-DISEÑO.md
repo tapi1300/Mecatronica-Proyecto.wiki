@@ -1,2 +1,18 @@
 
-TODO
+# ¿Y ahora qué?
+
+A la hora de ponernos a pensar qué  íbamos a realizar lo primero que dudamos fue entre un brazo robótico o un robot móvil. 
+Con el paso de los días y sabiendo que posiblemente no pudiéramos trabajar con las impresoras 3D tanto como nos hubiese gustado 
+nos decantamos por un robot móvil. Sin embargo, la idea de un brazo robótico no seguía llamando la atención y decidimos incluir uno de ellos
+en un diseño provisional hecho a mano alzada en el que tal vez sobrestimamos nuestras posibilidades.
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/Dise%C3%B1os/Dise%C3%B1o_con_brazo.jpeg)
+
+Pensamos en un principio realizar un robot móvil con dos brazos, sensor ultrasonidos y comunicación bluetooth con una pinza situada
+en uno de los brazos. Rápidamente descartamos esta idea debido a problemas que fuimos encontrando como conseguir la estabilidad del robot
+al contar con dos brazos.
+
+Después de esto realizamos otro boceto a mano alzada de un robot móvil que podría aproximarse más a nuestras posibilidades. Decidimos que iba a contar con un sensor ultrasonidos, una rueda loca para poder asegurarnos todas las posibilidades de movimiento y estabilidad y dos sensores infrarrojos.
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/Dise%C3%B1os/Boceto_final.jpeg)
+
+Es importante destacar que estos bocetos nos sirvieron para hacernos una idea inicial sobre lo que luego terminaríamos construyendo
