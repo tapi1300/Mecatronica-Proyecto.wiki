@@ -7,3 +7,5 @@ Una vez hecho esto, dispusimos todos los materiales para empezar el montaje:
 
 Lo siguiente que decidimos hacer fué marcar en la placa los lugares donde aproximadamente irían los sensores con un lápiz. Además indicamos también los lugares donde tendríamos que hacer los taladros para meter los tornillos. Esto fué realizado para la parte de abajo donde írian la rueda loca, los dos servos y los dos sensores infrarrojos y para la parte de arriba donde irían la placa arduino, la protoboard y la base del sensor ultrasonidos. En la siguiente imagen podemos ver la parte de abajo del robot:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/plantilla_abajo_inicial.jpeg)
+Muestro también la parte arriba del robot marcada:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/plantilla_agujeros_elementos.jpeg)
