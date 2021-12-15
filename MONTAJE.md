@@ -22,3 +22,12 @@ En este momento surgió uno de los problemas del montaje: a la hora de unir la c
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/ruedas_cortados_tornillos.jpeg)
 Después de cortar los 4 tornillos finalmente completamos el montaje de las ruedas:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/ruedas_unidas_servo.jpeg)
+
+# Sensores infrarrojos
+
+Una vez teníamos las ruedas montadas decidimos añadir los sensores infrarrojos al robot:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/infrarrojos.jpeg)
+
+Para ello debíamos hacer unos taladros en la madera para poder meter los tornillos. En este caso decidimos usar una broca de 2,75 mm:
+
