@@ -80,5 +80,5 @@ Una vez puestas las ruedas en el robot quedaba lidiar con el problema de la esta
 En las siguientes imágenes vemos varias vistas del resultado de la base para la rueda loca:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/vista_base_escuadra2.jpeg)
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/base_rueda_loca.jpeg)
-
+Para la colocación de esta base hemos tenido que tener en cuenta su posición y para ello la hemos atornillado a 7 cm de los lados del robot 
 
