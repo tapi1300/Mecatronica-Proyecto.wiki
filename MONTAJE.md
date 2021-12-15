@@ -41,6 +41,10 @@ Una vez realizado los agujeros debemos coger dos tornillos de 4 mm rosca-madera 
 Quedaría colocar el otro para que quedase simétrico:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/infra_puestos.jpeg)
 
+Como se puede apreciar en las fotos, otro de los problemas durante el montaje fué que nos equivocamos a la hora de poner los sensores infrarrojos ya que los colocamos al revés (potenciómetro mirando al suelo). Debido a ello tuvimos que retirarlos y darles la vuelta. Ahora apareció otro problema ya que con una tuerca no nos bastaba para poner el sensor ya que el potenciómetro chocaba con la parte de abajo del coche por lo que decidimos incluir una segunda tuerca:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/sensor_infra_cambiado.jpeg)
+
+
 
 
 
