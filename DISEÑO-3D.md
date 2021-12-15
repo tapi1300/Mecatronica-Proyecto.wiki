@@ -1,1 +1,1 @@
-![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/fotos/base_sensor_ultra.jpeg)
+# Componentes y caracteristicas
