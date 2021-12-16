@@ -7,4 +7,8 @@ En esta página iremos comentando uno a uno cada uno de los componentes incluyen
 Usaremos dos servo-motores de rotación continua ya que nos permiten girar completamente la rueda para realizar el movimiento. En este caso usaremos un servo de corriente continua que alcanza velocidades de rotación de 54 RPM conectado a un voltaje de 6V (en este caso no llegaremos nunca al máximo voltaje debido a la placa)
 
 Además usaremos una corona de 4 puntas. El servo, junto con la corona ha sido proporcionado por [Obijuan](https://github.com/Obijuan)
-En las siguientes imágenes podemos apreciar el diseño 3D de ambos componentes por separado. El diseño 3D de estas piezas lo hemos obtenido de la [biblioteca oficial de piezas de Freecad](https://github.com/FreeCAD/FreeCAD-library/tree/master/Electrical%20Parts/Servos/SpringRC-SM-S4303R)
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/servo_corona.jpg)
+
+**Ruedas**
+
+En este caso al contar con el servo SM-s4303R decidimos utilizar las ruedas para una corona de 4 brazos. Usamos el diseño para la rueda del printbot compatible con nuestro servo: [rueda](https://github.com/Obijuan/printbot_part_library/tree/master/wheels/Servo-SM-4303R-compatible)
