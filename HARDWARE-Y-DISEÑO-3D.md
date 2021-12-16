@@ -56,3 +56,19 @@ En un principio ibámos a utilizar una protoboard más larga pero nuestro compa�
 En este caso usaremos un ZUMbloq infrarrojos que nos permite detectar la luz reflejada y es capaz de diferenciar entre blanco y negro.
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/infrarrojos.jpeg)
+
+# **Ultrasonidos**
+
+Para el robot usamos el ultrasonidos HC-SR04. Es un sensor que nos permite medir distancia mediante ultrasonidos. Las carácteristicas más importantes son:
+
+* Voltaje de operación: 5V
+* Rango de medición: 2 a 450 cm 
+* Precisión: +- 3mm
+* Ángulo de apertura: 15º
+* Frecuencia de ultrasonidos: 40 KHz
+
+Dispone además de 4 pines: 
+* VCC (voltaje)
+* TRIG (Disparo del ultrasonidos)
+* ECHO (Recepción del ultrasonidos)
+* GND (tierra)
