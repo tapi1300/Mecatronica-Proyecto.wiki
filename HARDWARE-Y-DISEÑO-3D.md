@@ -35,3 +35,12 @@ En este caso usamos madera para la base del robot. Era un trozo de madera de 14x
 **Placa**
 
 En este caso decidimos usar la placa Elegoo UNO R3 compatible con Arduino 
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/elego.jpeg)
+
+Algunas de las carácterísticas más importantes son:
+
+* Microcontrolador: ATmega328
+* Voltaje de operación: 5V
+* Pines digitales: 14( de los cuales 6 proporcionan salida PWM)
+* Pines analógicos: 6
