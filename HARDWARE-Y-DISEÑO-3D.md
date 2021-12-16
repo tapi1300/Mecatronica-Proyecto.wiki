@@ -11,4 +11,8 @@ Además usaremos una corona de 4 puntas. El servo, junto con la corona ha sido p
 
 **Ruedas**
 
-En este caso al contar con el servo SM-s4303R decidimos utilizar las ruedas para una corona de 4 brazos. Usamos el diseño para la rueda del printbot compatible con nuestro servo: [rueda](https://github.com/Obijuan/printbot_part_library/tree/master/wheels/Servo-SM-4303R-compatible)
+En este caso al contar con el servo SM-s4303R decidimos utilizar las ruedas para una corona de 4 brazos. Usamos el diseño para la rueda del printbot compatible con nuestro servo: [rueda](https://github.com/Obijuan/printbot_part_library/tree/master/wheels/Servo-SM-4303R-compatible). En la siguiente imagen podemos ver el diseño 3D de esta:
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda.png)
+
+
+
