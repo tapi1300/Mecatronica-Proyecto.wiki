@@ -25,3 +25,13 @@ Con una de ellas tuvimos problemas a la hora de retirarla pero decidimos no repe
 En este caso utilizamos una rueda loca metálica de 9,5 mm que nos permita movernos en todas direcciones con sólo dos ruedas motrices
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca.jpg)
+
+**Base del robot**
+
+En este caso usamos madera para la base del robot. Era un trozo de madera de 14x14 cm que debimos lijar para poder trabajar con ella mejor.
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/madera.png)
+
+**Placa**
+
+En este caso decidimos usar la placa Elegoo UNO R3 compatible con Arduino 
