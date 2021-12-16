@@ -1,15 +1,15 @@
 En esta página iremos comentando uno a uno cada uno de los componentes incluyendo especificaciones y carácteristicas para más tarde mostrar una aproximación al diseño 3D de cada uno de ellos, en algunos casos de forma minimalista
 
-# Componentes y caracteristicas
+# COMPONENTES Y CARACTERÍSTICAS
 
-**Servo SM-s4303R**
+# **Servo SM-s4303R**
 
 Usaremos dos servo-motores de rotación continua ya que nos permiten girar completamente la rueda para realizar el movimiento. En este caso usaremos un servo de corriente continua que alcanza velocidades de rotación de 54 RPM conectado a un voltaje de 6V (en este caso no llegaremos nunca al máximo voltaje debido a la placa que serán 5V)
 
 Además usaremos una corona de 4 puntas. El servo, junto con la corona ha sido proporcionado por [Obijuan](https://github.com/Obijuan)
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/servo_corona.jpg)
 
-**Ruedas**
+# **Ruedas**
 
 En este caso al contar con el servo SM-s4303R decidimos utilizar las ruedas para una corona de 4 brazos. Usamos el diseño para la rueda del printbot compatible con nuestro servo: [rueda](https://github.com/Obijuan/printbot_part_library/tree/master/wheels/Servo-SM-4303R-compatible). En la siguiente imagen podemos ver el diseño 3D de esta:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda.png)
@@ -20,19 +20,19 @@ Con una de ellas tuvimos problemas a la hora de retirarla pero decidimos no repe
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/ruedas.jpeg)
 
-**Rueda loca**
+# **Rueda loca**
 
 En este caso utilizamos una rueda loca metálica de 9,5 mm que nos permita movernos en todas direcciones con sólo dos ruedas motrices
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca.jpg)
 
-**Base del robot**
+# **Base del robot**
 
 En este caso usamos madera para la base del robot. Era un trozo de madera de 14x14 cm que debimos lijar para poder trabajar con ella mejor.
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/madera.png)
 
-**Placa**
+# **Placa**
 
 En este caso decidimos usar la placa Elegoo UNO R3 compatible con Arduino 
 
@@ -45,13 +45,13 @@ Algunas de las carácterísticas más importantes son:
 * Pines digitales: 14( de los cuales 6 proporcionan salida PWM)
 * Pines analógicos: 6
 
-**Protoboard**
+# **Protoboard**
 
 En un principio ibámos a utilizar una protoboard más larga pero nuestro compañero [Dani ](https://github.com/DanParSeg/) nos prestó una placa de 82x55 mm que se adaptaba mejor a nuestras medidas así que decidimos usarla
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/protoboard.png)
 
-**Infrarrojos**
+# **Infrarrojos**
 
 En este caso usaremos un ZUMbloq infrarrojos que nos permite detectar la luz reflejada y es capaz de diferenciar entre blanco y negro.
 
