@@ -170,3 +170,5 @@ Diseño minimalista de la placa Elegoo UNO R3
 # **Infrarrojos**
 
 Realizamos un diseño minimalista del sensor infrarrojos
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/infra3d.png)
