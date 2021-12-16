@@ -125,6 +125,9 @@ Usamos también dos juntas tóricas apropiadas para el diámetro de nuestra rued
 
 Usaremos una batería de 5V para no tener que usar un regulador de tensión:
 
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/bateria1.jpeg)
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/bateria2.jpeg)
 # 2.DISEÑO 3D
 
 En este apartado mostraremos los diseños 3D diseñados mediante Freecad. En este proyecto hemos realizado dos versiones del robot con medidas y elementos diferentes por los que mostraré los dos.
