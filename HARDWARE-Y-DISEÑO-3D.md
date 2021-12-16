@@ -161,3 +161,7 @@ Diseño final:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_robot_def3d.png)
 
+# **Elegoo**
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/elegoo.png)
+
