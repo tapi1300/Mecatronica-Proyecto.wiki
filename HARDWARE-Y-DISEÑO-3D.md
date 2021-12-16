@@ -51,3 +51,8 @@ En un principio ibámos a utilizar una protoboard más larga pero nuestro compa�
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/protoboard.png)
 
+**Infrarrojos**
+
+En este caso usaremos un ZUMbloq infrarrojos que nos permite detectar la luz reflejada y es capaz de diferenciar entre blanco y negro.
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/infrarrojos.jpeg)
