@@ -137,3 +137,14 @@ En las siguientes imágenes podemos apreciar el diseño 3D de ambos componentes 
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda.png)
 
+# **Rueda loca**
+
+En este caso realizamos dos diseños de la rueda loca:
+
+Diseño inicial:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca_inicial.png)
+
+Diseño final:
+
+https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca_final.png
