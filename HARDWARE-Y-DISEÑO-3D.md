@@ -78,3 +78,12 @@ Dispone además de 4 pines:
 Además utilizamos una base específica para anclar nuestro sensor al robot:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_sensor_ultra.jpeg)
+
+# **Cableado**
+
+Para el proyecto necesitaremos cables tipo macho-macho y macho-hembra. En las siguientes imágenes podemos apreciar las condiciones de cada tipo respectivamente.
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/cablemachomacho.jpg)
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/cablemachohembra.jpg)
+
