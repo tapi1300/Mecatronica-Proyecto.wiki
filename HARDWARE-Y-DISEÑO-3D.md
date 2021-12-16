@@ -1,6 +1,6 @@
 En esta página iremos comentando uno a uno cada uno de los componentes incluyendo especificaciones y carácteristicas para más tarde mostrar una aproximación al diseño 3D de cada uno de ellos, en algunos casos de forma minimalista
 
-# COMPONENTES Y CARACTERÍSTICAS
+# 1.COMPONENTES Y CARACTERÍSTICAS
 
 # **Servo SM-s4303R**
 
@@ -115,4 +115,9 @@ Usamos también dos juntas tóricas apropiadas para el diámetro de nuestra rued
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/torica.jpeg)
 
-# DISEÑO 3D
+# 2.DISEÑO 3D
+
+En este apartado mostraremos los diseños 3D diseñados mediante Freecad. En este proyecto hemos realizado dos versiones del robot con medidas y elementos diferentes por los que mostraré los dos.
+
+# **Servo**
+
