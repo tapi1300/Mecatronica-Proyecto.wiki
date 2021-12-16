@@ -33,11 +33,12 @@ de esquivar obstáculos
 
 # Apartados
 
-Hemos dividido el proyecto en 4 partes:
+Hemos dividido el proyecto en 5 partes:
 1. Antes del diseño
-2. Diseño hardware
+2. Diseño hardware y 3D
 3. Montaje
 4. Diseño software
+5. Conclusiones
 
 
 
