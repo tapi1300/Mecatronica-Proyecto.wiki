@@ -87,3 +87,18 @@ Para el proyecto necesitaremos cables tipo macho-macho y macho-hembra. En las si
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/cablemachohembra.jpg)
 
+# **Tornillería**
+
+Para este robot hemos utilizado tornillos rosca madera de 4 mm
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/tornillo.jpeg)
+
+Usamos también tuercas de 4 mm
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/tuerca.jpeg)
+
+Para realizar los agujeros en los que irían los tornillos usamos una broca de 2,75 mm
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/broca.jpeg)
+
+
