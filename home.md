@@ -15,7 +15,7 @@ de esquivar obstáculos
 
 # Ingredientes
 
-* 2 motores
+* 2 servo-motores de rotación continua SM-s4303R
 * 2 ruedas fijas 
 * 1 rueda móvil 
 * Madera para la base
