@@ -123,7 +123,7 @@ Usamos también dos juntas tóricas apropiadas para el diámetro de nuestra rued
 
 # **Batería**
 
-Usaremos una batería de 5V para no tener que usar un regulador de tensión:
+Usaremos una batería de 5V para no tener que usar un regulador de tensión, ya que el arduino solo acepta 5V de tensión máxima:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/bateria1.jpeg)
 
