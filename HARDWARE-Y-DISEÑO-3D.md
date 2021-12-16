@@ -147,4 +147,4 @@ Diseño inicial:
 
 Diseño final:
 
-https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca_final.png
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca_final.png)
