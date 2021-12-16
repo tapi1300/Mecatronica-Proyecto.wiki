@@ -13,6 +13,7 @@ Además usaremos una corona de 4 puntas. El servo, junto con la corona ha sido p
 
 En este caso al contar con el servo SM-s4303R decidimos utilizar las ruedas para una corona de 4 brazos. Usamos el diseño para la rueda del printbot compatible con nuestro servo: [rueda](https://github.com/Obijuan/printbot_part_library/tree/master/wheels/Servo-SM-4303R-compatible). En la siguiente imagen podemos ver el diseño 3D de esta:
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda.png)
-
+Para imprimirla rueda utilizamos la impresora presente en el laboratorio de robótica: la impresora BCN3D SIGMA D25. 
+Para ello necesitamos [un software de impresión 3D](https://www.bcn3d.com/es/bcn3d-stratos/) que nos permita trabajar con los archivos stl exportados desde Freecad. En este caso tardamos 1 hora y media en imprimir las dos ruedas ya que estaban las dos impresoras disponibles
 
 
