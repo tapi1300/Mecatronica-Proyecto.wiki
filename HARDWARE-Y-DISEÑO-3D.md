@@ -216,5 +216,7 @@ Realizamos un diseño minimalista de la protoboard ya que solo queriamos comprob
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/proto.png)
 
+# **Diseño final**
 
+Por último muestro los dos diseños finales para este robot:
 
