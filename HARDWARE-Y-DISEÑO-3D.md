@@ -18,3 +18,6 @@ Para imprimirla rueda utilizamos la impresora presente en el laboratorio de rob�
 Para ello necesitamos [un software de impresión 3D](https://www.bcn3d.com/es/bcn3d-stratos/) que nos permita trabajar con los archivos stl exportados desde Freecad. En este caso tardamos 1 hora y media en imprimir las dos ruedas ya que estaban las dos impresoras disponibles
 Con una de ellas tuvimos problemas a la hora de retirarla pero decidimos no repetirla ya qué las impurezas no afectaban al hueco donde iría colocada la junta tórica. En esta imagen podemos ver el resultado de la impresión 3D:
 
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/ruedas.jpeg)
+
+
