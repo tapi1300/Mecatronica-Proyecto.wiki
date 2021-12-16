@@ -172,3 +172,19 @@ Diseño minimalista de la placa Elegoo UNO R3
 Realizamos un diseño minimalista del sensor infrarrojos
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/infra3d.png)
+
+# **Ultrasonidos**
+
+Realizamos un diseño minimalista para el sensor ultrasonidos. A su vez realizamos un diseño inicial de la base para el sensor(iba a ser de madera inicialmente) y una para la definitiva (plástico y anclada con tornillos)
+
+HC-SR04:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/hc3d.png)
+
+Diseño inicial de la base del sensor:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_ultra3d.png)
+
+Diseño final de la base del sensor:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_final3d.png)
