@@ -72,3 +72,9 @@ Dispone además de 4 pines:
 * TRIG (Disparo del ultrasonidos)
 * ECHO (Recepción del ultrasonidos)
 * GND (tierra)
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/ultrasound.jpeg)
+
+Además utilizamos una base específica para anclar nuestro sensor al robot:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_sensor_ultra.jpeg)
