@@ -128,3 +128,7 @@ En este apartado mostraremos los diseños 3D diseñados mediante Freecad. En est
 # **Servo**
 
 En las siguientes imágenes podemos apreciar el diseño 3D de ambos componentes por separado(servo y corona). El diseño 3D de estas piezas lo hemos obtenido de la [biblioteca oficial de piezas de Freecad](https://github.com/FreeCAD/FreeCAD-library/tree/master/Electrical%20Parts/Servos/SpringRC-SM-S4303R)                                                  
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/servo.png)
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/corona.png)
