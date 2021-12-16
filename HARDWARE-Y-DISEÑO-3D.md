@@ -132,3 +132,8 @@ En las siguientes imágenes podemos apreciar el diseño 3D de ambos componentes 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/servo.png)
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/corona.png)
+
+# **Rueda**
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda.png)
+
