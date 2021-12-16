@@ -6,6 +6,8 @@ En esta página iremos comentando uno a uno cada uno de los componentes incluyen
 
 Usaremos dos servo-motores de rotación continua ya que nos permiten girar completamente la rueda para realizar el movimiento. En este caso usaremos un servo de corriente continua que alcanza velocidades de rotación de 54 RPM conectado a un voltaje de 6V (en este caso no llegaremos nunca al máximo voltaje debido a la placa que serán 5V)
 
+Fuente: [Datasheet](http://www.datasheet.es/PDF/897794/SM-S4303R-pdf.html)
+
 Además usaremos una corona de 4 puntas. El servo, junto con la corona ha sido proporcionado por [Obijuan](https://github.com/Obijuan)
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/servo_corona.jpg)
 
@@ -45,6 +47,8 @@ Algunas de las carácterísticas más importantes son:
 * Pines digitales: 14( de los cuales 6 proporcionan salida PWM)
 * Pines analógicos: 6
 
+Fuente: [Datasheet](https://epow0.org/~amki/car_kit/Datasheet/ELEGOO%20UNO%20R3%20Board.pdf)
+
 # **Protoboard**
 
 En un principio ibámos a utilizar una protoboard más larga pero nuestro compañero [Dani ](https://github.com/DanParSeg/) nos prestó una placa de 82x55 mm que se adaptaba mejor a nuestras medidas así que decidimos usarla
@@ -66,6 +70,8 @@ Para el robot usamos el ultrasonidos HC-SR04. Es un sensor que nos permite medir
 * Precisión: +- 3mm
 * Ángulo de apertura: 15º
 * Frecuencia de ultrasonidos: 40 KHz
+
+Fuente: [Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
 
 Dispone además de 4 pines: 
 * VCC (voltaje)
