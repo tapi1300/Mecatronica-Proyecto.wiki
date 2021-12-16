@@ -20,4 +20,6 @@ Con una de ellas tuvimos problemas a la hora de retirarla pero decidimos no repe
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/ruedas.jpeg)
 
+**Rueda loca**
 
+En este caso utilizamos una rueda loca metálica de 9,5 mm
