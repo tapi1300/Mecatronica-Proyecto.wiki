@@ -149,11 +149,15 @@ Diseño final:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca_final.png)
 
-Base del robot:
+# **Base del robot**:
 
 De nuevo realizamos dos modelos para la base del robot. En un principio pensamos que sería más alargada pero finalmente decidimos hacerlo como un cuadrado
 
 Diseño inicial:
 
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_robot_init3d.png)
 
 Diseño final:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_robot_def3d.png)
+
