@@ -193,7 +193,18 @@ Diseño final de la base del sensor:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_final3d.png)
 
-# **Escuadras**
+# **Base rueda loca**
 
-Diseño de las escuadras que usaremos para la base a la que uniremos la rueda loca
+Primero diseñamos una escuadra que usaremos para la base de la rueda loca:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/escuadras.png)
+
+Seguidamente unimos las dos escuadras:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/base_rueda_loca3d.png)
+
+Finalmente añadimos la rueda loca a la base:
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/union_rueda_loca.png)
+
 
