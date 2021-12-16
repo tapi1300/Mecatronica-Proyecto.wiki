@@ -163,5 +163,10 @@ Diseño final:
 
 # **Elegoo**
 
+Diseño minimalista de la placa Elegoo UNO R3
+
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/elegoo.png)
 
+# **Infrarrojos**
+
+Realizamos un diseño minimalista del sensor infrarrojos
