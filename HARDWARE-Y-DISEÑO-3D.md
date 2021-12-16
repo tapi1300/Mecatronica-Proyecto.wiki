@@ -101,4 +101,6 @@ Para realizar los agujeros en los que irían los tornillos usamos una broca de 2
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/broca.jpeg)
 
+# **Escuadras y remaches**
 
+Como explicaré en la parte correspondiente al [montaje](https://github.com/tapi1300/Mecatronica-Proyecto/wiki/MONTAJE), para realizar la base para la rueda loca ha sido necesario el uso de dos escuadras y un remache de aluminio de 6 mm
