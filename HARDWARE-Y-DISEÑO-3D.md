@@ -210,4 +210,11 @@ Finalmente añadimos la rueda loca a la base:
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/union_rueda_loca.png)
 
+# **Protoboard**
+
+Realizamos un diseño minimalista de la protoboard ya que solo queriamos comprobar como se ajustaba al diseño final
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/proto.png)
+
+
 
