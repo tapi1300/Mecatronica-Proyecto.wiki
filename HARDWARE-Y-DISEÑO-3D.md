@@ -4,7 +4,7 @@ En esta página iremos comentando uno a uno cada uno de los componentes incluyen
 
 **Servo SM-s4303R**
 
-Usaremos dos servo-motores de rotación continua ya que nos permiten girar completamente la rueda para realizar el movimiento. En este caso usaremos un servo de corriente continua que alcanza velocidades de rotación de 54 RPM conectado a un voltaje de 6V (en este caso no llegaremos nunca al máximo voltaje debido a la placa)
+Usaremos dos servo-motores de rotación continua ya que nos permiten girar completamente la rueda para realizar el movimiento. En este caso usaremos un servo de corriente continua que alcanza velocidades de rotación de 54 RPM conectado a un voltaje de 6V (en este caso no llegaremos nunca al máximo voltaje debido a la placa que serán 5V)
 
 Además usaremos una corona de 4 puntas. El servo, junto con la corona ha sido proporcionado por [Obijuan](https://github.com/Obijuan)
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/servo_corona.jpg)
@@ -22,4 +22,6 @@ Con una de ellas tuvimos problemas a la hora de retirarla pero decidimos no repe
 
 **Rueda loca**
 
-En este caso utilizamos una rueda loca metálica de 9,5 mm
+En este caso utilizamos una rueda loca metálica de 9,5 mm que nos permita movernos en todas direcciones con sólo dos ruedas motrices
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/rueda_loca.jpg)
