@@ -44,3 +44,10 @@ Algunas de las carácterísticas más importantes son:
 * Voltaje de operación: 5V
 * Pines digitales: 14( de los cuales 6 proporcionan salida PWM)
 * Pines analógicos: 6
+
+**Protoboard**
+
+En un principio ibámos a utilizar una protoboard más larga pero nuestro compañero [Dani ](https://github.com/DanParSeg/) nos prestó una placa de 82x55 mm que se adaptaba mejor a nuestras medidas así que decidimos usarla
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/protoboard.png)
+
