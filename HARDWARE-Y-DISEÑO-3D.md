@@ -108,3 +108,9 @@ Como explicaré en la parte correspondiente al [montaje](https://github.com/tapi
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/escuadra.jpeg)
 
 ![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/remache.png)
+
+# **Juntas tóricas**
+
+Usamos también dos juntas tóricas apropiadas para el diámetro de nuestra rueda que es de 55 mm
+
+![](https://github.com/tapi1300/Mecatronica-Proyecto/blob/main/img_wiki/torica.jpeg)
