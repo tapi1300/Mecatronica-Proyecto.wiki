@@ -34,11 +34,11 @@ Otro de los problemas que teníamos eran las dudas a la hora de decidir que mate
 
 # Aspectos a tener en cuenta.
 Los puntos a tener en cuenta son muchos, destacando los siguientes:
-    * Estudio de las características de los componentes en relación calidad/precio.
-    * Estudio del manejo del software de programación y simulación.
-    * Correcto diseño y configuración de los programas.
-    * Correcto diseño de planos.
-    * Realización de simulaciones para depurar errores.
-    * Asegurar una buena respuesta del mini robot ante estímulos
-    * Buscar los materiales adecuados para el prototipo del chasis.
-    * Seleccionar el diseño más competitivo dado el carácter de este proyecto.
+* Estudio de las características de los componentes en relación calidad/precio.
+* Estudio del manejo del software de programación y simulación.
+* Correcto diseño y configuración de los programas.
+* Correcto diseño de planos.
+* Realización de simulaciones para depurar errores.
+* Asegurar una buena respuesta del mini robot ante estímulos
+* Buscar los materiales adecuados para el prototipo del chasis.
+* Seleccionar el diseño más competitivo dado el carácter de este proyecto.
